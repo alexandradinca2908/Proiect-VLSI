@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <circuit>
   <version>2</version>
-  <attributes/>
+  <attributes>
+    <entry>
+      <string>romContent</string>
+      <romList>
+        <roms/>
+      </romList>
+    </entry>
+    <entry>
+      <string>Width</string>
+      <int>4</int>
+    </entry>
+  </attributes>
   <visualElements>
     <visualElement>
       <elementName>MUX2X1.dig</elementName>
@@ -48,166 +59,6 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>a0</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="-200"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b0</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="-240"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a1</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="-80"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b1</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="-120"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a2</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="40"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b2</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="0"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a3</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="160"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b3</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="120"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a4</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="280"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b4</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="240"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a5</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="400"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b5</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="360"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a6</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="520"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b6</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="480"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>a7</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="640"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>b7</string>
-        </entry>
-      </elementAttributes>
-      <pos x="420" y="600"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
           <string>S</string>
         </entry>
       </elementAttributes>
@@ -218,85 +69,97 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>out3</string>
+          <string>out</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
         </entry>
       </elementAttributes>
-      <pos x="660" y="140"/>
+      <pos x="760" y="-220"/>
     </visualElement>
     <visualElement>
-      <elementName>Out</elementName>
+      <elementName>In</elementName>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>out0</string>
+          <string>a</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
         </entry>
       </elementAttributes>
-      <pos x="660" y="-220"/>
+      <pos x="320" y="-200"/>
     </visualElement>
     <visualElement>
-      <elementName>Out</elementName>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>8</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>1,1,1,1,1,1,1,1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="400" y="-200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>out1</string>
+          <string>b</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
         </entry>
       </elementAttributes>
-      <pos x="660" y="-100"/>
+      <pos x="120" y="-240"/>
     </visualElement>
     <visualElement>
-      <elementName>Out</elementName>
+      <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>out2</string>
+          <string>splitterSpreading</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>8</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>1,1,1,1,1,1,1,1</string>
         </entry>
       </elementAttributes>
-      <pos x="660" y="20"/>
+      <pos x="200" y="-240"/>
     </visualElement>
     <visualElement>
-      <elementName>Out</elementName>
+      <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>out4</string>
+          <string>splitterSpreading</string>
+          <int>6</int>
         </entry>
-      </elementAttributes>
-      <pos x="660" y="260"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>out5</string>
+          <string>Input Splitting</string>
+          <string>1,1,1,1,1,1,1,1</string>
         </entry>
       </elementAttributes>
-      <pos x="660" y="380"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>out6</string>
-        </entry>
-      </elementAttributes>
-      <pos x="660" y="500"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>out7</string>
-        </entry>
-      </elementAttributes>
-      <pos x="660" y="620"/>
+      <pos x="680" y="-220"/>
     </visualElement>
   </visualElements>
   <wires>
     <wire>
-      <p1 x="420" y="0"/>
+      <p1 x="220" y="0"/>
       <p2 x="520" y="0"/>
     </wire>
     <wire>
@@ -309,7 +172,11 @@
     </wire>
     <wire>
       <p1 x="580" y="260"/>
-      <p2 x="660" y="260"/>
+      <p2 x="680" y="260"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-200"/>
+      <p2 x="400" y="-200"/>
     </wire>
     <wire>
       <p1 x="420" y="-200"/>
@@ -325,7 +192,7 @@
     </wire>
     <wire>
       <p1 x="580" y="140"/>
-      <p2 x="660" y="140"/>
+      <p2 x="680" y="140"/>
     </wire>
     <wire>
       <p1 x="420" y="-80"/>
@@ -345,15 +212,15 @@
     </wire>
     <wire>
       <p1 x="580" y="20"/>
-      <p2 x="660" y="20"/>
+      <p2 x="680" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="600"/>
+      <p2 x="520" y="600"/>
     </wire>
     <wire>
       <p1 x="420" y="280"/>
       <p2 x="520" y="280"/>
-    </wire>
-    <wire>
-      <p1 x="420" y="600"/>
-      <p2 x="520" y="600"/>
     </wire>
     <wire>
       <p1 x="480" y="-220"/>
@@ -361,15 +228,19 @@
     </wire>
     <wire>
       <p1 x="580" y="-220"/>
-      <p2 x="660" y="-220"/>
+      <p2 x="680" y="-220"/>
+    </wire>
+    <wire>
+      <p1 x="700" y="-220"/>
+      <p2 x="760" y="-220"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="480"/>
+      <p2 x="520" y="480"/>
     </wire>
     <wire>
       <p1 x="420" y="160"/>
       <p2 x="520" y="160"/>
-    </wire>
-    <wire>
-      <p1 x="420" y="480"/>
-      <p2 x="520" y="480"/>
     </wire>
     <wire>
       <p1 x="480" y="-100"/>
@@ -377,15 +248,15 @@
     </wire>
     <wire>
       <p1 x="580" y="-100"/>
-      <p2 x="660" y="-100"/>
+      <p2 x="680" y="-100"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="360"/>
+      <p2 x="520" y="360"/>
     </wire>
     <wire>
       <p1 x="420" y="40"/>
       <p2 x="520" y="40"/>
-    </wire>
-    <wire>
-      <p1 x="420" y="360"/>
-      <p2 x="520" y="360"/>
     </wire>
     <wire>
       <p1 x="480" y="620"/>
@@ -393,14 +264,18 @@
     </wire>
     <wire>
       <p1 x="580" y="620"/>
-      <p2 x="660" y="620"/>
+      <p2 x="680" y="620"/>
     </wire>
     <wire>
-      <p1 x="420" y="-240"/>
+      <p1 x="220" y="-240"/>
       <p2 x="520" y="-240"/>
     </wire>
     <wire>
-      <p1 x="420" y="240"/>
+      <p1 x="120" y="-240"/>
+      <p2 x="200" y="-240"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="240"/>
       <p2 x="520" y="240"/>
     </wire>
     <wire>
@@ -409,14 +284,14 @@
     </wire>
     <wire>
       <p1 x="580" y="500"/>
-      <p2 x="660" y="500"/>
+      <p2 x="680" y="500"/>
     </wire>
     <wire>
-      <p1 x="420" y="-120"/>
+      <p1 x="220" y="-120"/>
       <p2 x="520" y="-120"/>
     </wire>
     <wire>
-      <p1 x="420" y="120"/>
+      <p1 x="220" y="120"/>
       <p2 x="520" y="120"/>
     </wire>
     <wire>
@@ -425,7 +300,7 @@
     </wire>
     <wire>
       <p1 x="580" y="380"/>
-      <p2 x="660" y="380"/>
+      <p2 x="680" y="380"/>
     </wire>
     <wire>
       <p1 x="480" y="-340"/>
